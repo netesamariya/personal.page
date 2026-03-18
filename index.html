@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Коваленко Петро Олександрович - Персональна сторінка</title>
+    <style>
+        /* Основні змінні кольорів */
+        :root {
+            --primary-blue: #4169E1;
+            --hover-blue: #2e4cad;
+            --bg-gray: #f4f4f4;
+            --border-color: #ddd;
+            --text-color: #333;
+            --green-btn: #5d9b5d;
+        }
+
+        /* Плавний скрол */
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 20px;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+            background-color: var(--bg-gray);
+            color: var(--text-color);
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            padding: 20px;
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        }
+
+        /* Шапка сайту */
+        .header-section {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 30px;
+            gap: 20px;
+        }
+
+        .profile-info {
+            display: flex;
+            gap: 25px;
+            flex-grow: 1;
+        }
+
+        .profile-photo {
+            width: 150px;
+            height: 180px;
+            object-fit: cover;
+            border: 1px solid var(--border-color);
+            border-radius: 4px;
+        }
+
+        .contact-details h1 {
+            margin: 0 0 10px 0;
+            font-size: 26px;
+            color: #222;
+        }
+
+        .contact-details p {
+            margin: 5px 0;
+            font-size: 15px;
+        }
+
+        /* Навігаційне меню (Сині кнопки) */
+        .nav-buttons {
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+            width: 260px;
+            flex-shrink: 0;
+        }
+
+        .nav-buttons a {
+            background-color: var(--primary-blue);
+            color: white;
+            text-decoration: none;
+            padding: 10px 15px;
+            border-radius: 4px;
+            font-size: 14px;
+            font-weight: 500;
+            transition: all 0.3s ease;
+            display: block;
+        }
+
+        .nav-buttons a:hover {
+            background-color: var(--hover-blue);
+            padding-left: 20px;
+        }
+
+        /* Стилі для секцій */
+        .section {
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            padding: 25px;
+            margin-bottom: 25px;
+            background-color: #fff;
+        }
+
+        .section h2 {
+            margin-top: 0;
+            font-size: 20px;
+            border-bottom: 2px solid var(--bg-gray);
+            padding-bottom: 12px;
+            margin-bottom: 20px;
+            color: #2c3e50;
+        }
+
+        /* Таблиці */
+        .table-responsive {
+            overflow-x: auto;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 14px;
+        }
+
+        table, th, td {
+            border: 1px solid #ddd;
+        }
+
+        th {
+            background-color: #f8f9fa;
+            padding: 12px;
+            text-align: left;
+        }
+
+        td {
+            padding: 12px;
+        }
+
+        /* Матеріали (Зелені кнопки) */
+        .download-buttons {
+            display: flex;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        .btn-green {
+            background-color: var(--green-btn);
+            color: white;
+            padding: 10px 16px;
+            text-decoration: none;
+            border-radius: 4px;
+            font-size: 13px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            transition: opacity 0.3s;
+        }
+
+        .btn-green:hover {
+            opacity: 0.9;
+        }
+
+        /* Новини */
+        .news-item {
+            background-color: #fcfcfc;
+            border-left: 4px solid var(--primary-blue);
+            padding: 15px;
+            margin-bottom: 15px;
+            border-radius: 4px;
+        }
+
+        /* Футер */
+        footer {
+            margin-top: 40px;
+            padding: 30px 0;
+            border-top: 1px solid var(--border-color);
+            text-align: center;
+            font-size: 14px;
+        }
+
+        footer a {
+            color: var(--primary-blue);
+            text-decoration: none;
+            margin: 0 10px;
+        }
+
+        /* --- Адаптивність для мобільних пристроїв --- */
+        @media (max-width: 768px) {
+            .header-section {
+                flex-direction: column;
+            }
+
+            .profile-info {
+                flex-direction: column;
+                align-items: center;
+                text-align: center;
+            }
+
+            .nav-buttons {
+                width: 100%;
+                position: sticky;
+                top: 0;
+                z-index: 1000;
+                background: white;
+                padding: 10px 0;
+                flex-direction: row;
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            .nav-buttons a {
+                font-size: 12px;
+                padding: 8px 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    
+    <header class="header-section">
+        <div class="profile-info">
+            <img src="photo.png" alt="Коваленко Петро Олександрович" class="profile-photo">
+            
+            <div class="contact-details">
+                <h1>Коваленко Петро Олександрович</h1>
+                <p><strong>Професор, Доктор технічних наук</strong></p>
+                <p>📧 <a href="mailto:p.kovalenko@example.edu.ua">p.kovalenko@example.edu.ua</a></p>
+                <p>📞 +380 11 111 11 11</p>
+                <p>🏢 Кабінет: 305</p>
+                <p>🕒 Консультації: Вт 14:00-16:00</p>
+            </div>
+        </div>
+
+        <nav class="nav-buttons">
+            <a href="#general">Загальна інформація</a>
+            <a href="#education">Освіта</a>
+            <a href="#research">Наукова діяльність</a>
+            <a href="#publications">Публікації</a>
+            <a href="#courses">Навчальні дисципліни</a>
+            <a href="#materials">Матеріали для студентів</a>
+            <a href="#news">Новини</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="general" class="section">
+            <h2>Загальна інформація</h2>
+            <p>Петро Олександрович Коваленко є провідним фахівцем у галузі комп'ютерних наук, спеціалізуючись на штучному інтелекті та машинному навчанні. Його наукові інтереси включають розробку нових алгоритмів для обробки природної мови, комп'ютерного зору та інтелектуальних систем підтримки прийняття рішень.</p>
+        </section>
+
+        <section id="education" class="section">
+            <h2>Освіта та професійний досвід</h2>
+            <div class="table-responsive">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Роки</th>
+                            <th>Назва установи</th>
+                            <th>Посада/Ступінь</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>2010-2014</td><td>НТУУ "КПІ"</td><td>Бакалавр комп'ютерних наук</td></tr>
+                        <tr><td>2014-2016</td><td>НТУУ "КПІ"</td><td>Магістр комп'ютерних наук</td></tr>
+                        <tr><td>2016-2019</td><td>НТУУ "КПІ"</td><td>Кандидат технічних наук</td></tr>
+                        <tr><td>2019-донині</td><td>НУ "Львівська Політехніка"</td><td>Професор кафедри</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section id="research" class="section">
+            <h2>Наукова діяльність</h2>
+            <ul>
+                <li>Дослідження глибокого навчання для аналізу медичних зображень.</li>
+                <li>Участь у конференції "AI in Healthcare 2023".</li>
+                <li>Керівник проєкту прогнозування погодних умов.</li>
+                <li>Член програмного комітету "Data Science & AI Summit".</li>
+            </ul>
+        </section>
+
+        <section id="publications" class="section">
+            <h2>Публікації</h2>
+            <ul>
+                <li>Коваленко П.О. "Оптимізація алгоритмів ML", 2022.</li>
+                <li>"Deep Learning Approaches for NLU", 2021.</li>
+                <li>Посібник: "Вступ до штучного інтелекту", 2020.</li>
+            </ul>
+        </section>
+
+        <section id="courses" class="section">
+            <h2>Навчальні дисципліни</h2>
+            <div class="table-responsive">
+                <table>
+                    <tr><th>Назва</th><th>Рівень</th><th>Семестр</th></tr>
+                    <tr><td>Штучний інтелект</td><td>Бакалавр</td><td>5</td></tr>
+                    <tr><td>Машинне навчання</td><td>Магістр</td><td>1</td></tr>
+                </table>
+            </div>
+        </section>
+
+        <section id="materials" class="section">
+            <h2>Матеріали для студентів</h2>
+            <div class="download-buttons">
+                <a href="#" class="btn-green">📂 Лекція 1: Вступ ⬇</a>
+                <a href="#" class="btn-green">📊 Презентація ⬇</a>
+                <a href="#" class="btn-green">📝 Завдання 1 ⬇</a>
+                <a href="#" class="btn-green">📕 Метод. вказівки ⬇</a>
+            </div>
+        </section>
+
+        <section id="news" class="section">
+            <h2>Новини або оголошення</h2>
+            <div class="news-item">
+                <strong>📅 Зміна розкладу (15.10.2023)</strong>
+                Консультації переносяться на середу, 10:00-12:00.
+            </div>
+            <div class="news-item">
+                <strong>📢 Семінар "Майбутнє AI" (01.11.2023)</strong>
+                Запрошуємо в аудиторію 201.
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>Електронна пошта: p.kovalenko@example.edu.ua</p>
+        <p>Телефон: +380 11 111 11 11</p>
+        <p>Кабінет: 305</p>
+        <p>Години консультацій: Вт 14:00-16:00</p>
+        
+        <div class="footer-links">
+            <a href="#">Офіційний сайт університету</a>
+            <a href="#">f Facebook</a>
+        </div>
+    </footer>
+
+</div>
+
+</body>
+</html>
